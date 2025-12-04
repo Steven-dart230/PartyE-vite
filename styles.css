@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #111111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Almendra', cursive;
+  color: #F5EFE6;
+}
+
+.invite {
+  width: 850px;
+  height: 500px;
+  display: flex;
+  border: 2px solid #CFAE70;
+  background: #111111;
+}
+
+/* LEFT BOX - vertically centered, left-aligned text */
+.left {
+  width: 50%;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centers vertically */
+  align-items: flex-start; /* left-align content horizontally */
+  text-align: left;        /* left-align text */
+  border-right: 1px solid #2a2a2a;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+  color: #CFAE70;
+  margin-bottom: 15px;
+}
+
+.info {
+  font-size: 16px;
+  margin: 4px 0;
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+.rsvp {
+  margin: 20px 0 5px 0;
+  padding: 12px 30px;
+  border: 1px solid #CFAE70;
+  background: transparent;
+  color: #CFAE70;
+  font-size: 14px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.rsvp:hover {
+  background: #CFAE70;
+  color: #111111;
+}
+
+.host {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-top: 15px;
+}
+
+.contact-info {
+  margin-top: 25px; /* space from 'Yours Truly' */
+}
+
+.contact-info .host {
+  margin-top: 0; /* no extra space between the lines inside contact info */
+}
+
+/* RIGHT BOX - CONTAINED CANVAS */
+.right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;   /* keeps canvas inside */
+  height: 100%;       /* matches invite box height */
+}
